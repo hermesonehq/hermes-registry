@@ -25,6 +25,11 @@ services:
 
   app:
     image: ghcr.io/hermesonehq/hermes-registry:latest
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
     environment:
       DATABASE_URL: postgres://${POSTGRES_USER:-hermes}:${POSTGRES_PASSWORD:-hermes}@db:5432/${POSTGRES_DB:-hermes}
       # RUN_MIGRATIONS: "false"   # set on extra replicas so they don't re-seed
