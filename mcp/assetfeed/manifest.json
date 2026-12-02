@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1",
+  "type": "mcp",
+  "id": "assetfeed",
+  "name": "AssetFeed",
+  "version": "1.0.0",
+  "description": "Market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection (English), over a remote server. Sign in with OAuth or an API key. Free accounts get 100 credits a month.",
+  "author": { "name": "AssetFeed", "url": "https://assetfeed.com/mcp" },
+  "license": "Apache-2.0",
+  "source": "https://github.com/assetfeed/assetfeed-mcp",
+  "tags": ["trading", "market-data", "crypto", "stocks", "markets", "ai-detection"],
+  "icon": "icon.svg",
+  "compatibility": { "hermes": ">=0.3.0", "desktop": ">=0.6.0" },
+  "permissions": ["network"],
+  "transport": "http",
+  "url": "https://api.assetfeed.com/mcp"
+}
