@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1",
+  "type": "mcp",
+  "id": "worklittle/jobs",
+  "name": "Worklittle Jobs",
+  "version": "1.2.1",
+  "description": "Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account. Search works with no sign-in.",
+  "author": {
+    "name": "Worklittle",
+    "url": "https://worklittle.com"
+  },
+  "license": "MIT",
+  "source": "https://github.com/worklittle/jobs-mcp",
+  "tags": [
+    "jobs",
+    "careers",
+    "search",
+    "oauth"
+  ],
+  "icon": "icon.png",
+  "compatibility": {
+    "hermes": ">=0.3.0",
+    "desktop": ">=0.6.0"
+  },
+  "permissions": [
+    "network"
+  ],
+  "transport": "http",
+  "url": "https://mcp.worklittle.com/"
+}
