@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1",
+  "type": "mcp",
+  "id": "leadsets",
+  "name": "Leadsets",
+  "version": "1.0.0",
+  "description": "Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search people and companies, enrich records, and verify work emails through the remote Leadsets MCP server. Sign up free: 1,000 free enrichments plus 100 free search records, no card.",
+  "author": { "name": "Leadsets", "url": "https://www.leadsets.ai" },
+  "license": "MIT",
+  "source": "https://github.com/leadsets/leadsets-mcp",
+  "tags": ["leadsets", "b2b-data", "lead-generation", "data-enrichment", "email-verification", "sales-prospecting"],
+  "icon": "icon.png",
+  "compatibility": { "hermes": ">=0.3.0", "desktop": ">=0.6.0" },
+  "permissions": ["network"],
+  "transport": "http",
+  "url": "https://mcp.leadsets.ai"
+}
