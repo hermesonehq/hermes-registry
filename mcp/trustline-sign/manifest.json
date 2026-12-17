@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1",
+  "type": "mcp",
+  "id": "trustline-sign",
+  "name": "Trustline Sign",
+  "version": "0.1.1",
+  "description": "Hosted e-signature server for agents. Create documents from scratch or from existing PDFs, send them for signature, and track them until signed. Paid subscription with a 14-day trial. Agent approval is optional and off by default.",
+  "author": {
+    "name": "Versatly",
+    "url": "https://trustline.app"
+  },
+  "license": "MIT",
+  "source": "https://github.com/Versatly/trustline-mcp",
+  "tags": [
+    "e-signature",
+    "contracts",
+    "documents",
+    "agents"
+  ],
+  "icon": "icon.svg",
+  "compatibility": {
+    "hermes": ">=0.3.0",
+    "desktop": ">=0.6.0"
+  },
+  "permissions": [
+    "network"
+  ],
+  "transport": "http",
+  "url": "https://trustline.app/api/mcp"
+}
