@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1",
+  "type": "mcp",
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "version": "1.0.0",
+  "description": "Zero-auth medical reference MCP server with 12 read-only tools for evidence-based health guides, knowledge graph lookup, and WHO Asia-Pacific clinical calculators.",
+  "author": {
+    "name": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com"
+  },
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/healthvietnam/healthvietnam.com",
+  "tags": [
+    "health",
+    "medical",
+    "nutrition",
+    "reference"
+  ],
+  "icon": "icon.svg",
+  "compatibility": {
+    "hermes": ">=0.3.0",
+    "desktop": ">=0.6.0"
+  },
+  "permissions": [
+    "network"
+  ],
+  "transport": "http",
+  "url": "https://healthvietnam.com/mcp"
+}
