@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1",
+  "type": "mcp",
+  "id": "linkedcamp",
+  "name": "LinkedCamp",
+  "version": "1.0.0",
+  "description": "Run LinkedIn and email outreach from Hermes: campaigns, sequences, leads, unified inbox and analytics through the remote LinkedCamp MCP server. Requires a paid LinkedCamp plan (Pro or Agency).",
+  "author": { "name": "LinkedCamp", "url": "https://www.linkedcamp.com" },
+  "license": "MIT",
+  "source": "https://github.com/LinkedCamp/linkedcamp-mcp",
+  "tags": ["linkedcamp", "linkedin", "email-outreach", "sales", "lead-generation", "campaigns"],
+  "icon": "icon.png",
+  "compatibility": { "hermes": ">=0.3.0", "desktop": ">=0.6.0" },
+  "permissions": ["network"],
+  "transport": "http",
+  "url": "https://mcp.linkedcamp.com/mcp"
+}
